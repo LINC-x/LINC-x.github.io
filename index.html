@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>林灿旭</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0d0e18);
+  --ink:light-dark(#14110f,#ecebf2);
+  --sub:light-dark(#5d5a57,#a3a3b5);
+  --line:light-dark(#e6e4e1,#262838);
+  --acc:light-dark(#1d2bd8,#8f99ff);
+  --well:light-dark(#f3f2f0,#161827);
+  --sans:"Inter","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --serif:"Noto Serif SC","Songti SC",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible,video:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+img,video{max-width:100%;display:block}
+.band{padding-block:clamp(36px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:20px}
+nav b{font:700 17px/1 var(--serif);letter-spacing:.04em}
+nav div{display:flex;gap:6px;flex-wrap:wrap}
+nav div a{color:var(--sub);text-decoration:none;font-size:15px;padding:10px 10px;border-radius:6px}
+nav div a:hover{color:var(--ink);background:var(--well)}
+
+.hero{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start;padding-block:clamp(24px,5vw,72px) clamp(12px,3vw,32px)}
+.who img{width:clamp(96px,11vw,132px);aspect-ratio:3/4;height:auto;object-fit:cover;border-radius:4px;margin-bottom:28px}
+h1{font:900 clamp(52px,8vw,96px)/1 var(--serif);margin:0;letter-spacing:.03em}
+.who small{display:block;color:var(--sub);font-size:16px;margin-top:14px;letter-spacing:.02em}
+.intro{padding-top:clamp(0px,1vw,8px)}
+.lead{font-size:clamp(18px,1.9vw,22px);line-height:1.75;margin:0 0 16px;max-width:32em}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 24px;margin:36px 0 0;padding-top:24px;border-top:1px solid var(--line);font-size:16px}
+.facts dt{color:var(--sub)}
+.facts dd{margin:0}
+figcaption{color:var(--sub);font-size:14px;margin-top:10px;line-height:1.6}
+
+h2{font:700 clamp(28px,3.4vw,40px)/1.1 var(--serif);margin:0 0 clamp(28px,4vw,48px);padding-top:18px;border-top:3px solid var(--ink)}
+h3{font:700 clamp(21px,2.2vw,26px)/1.3 var(--sans);margin:4px 0 14px}
+.meta{color:var(--sub);font-size:14.5px}
+ul{margin:0;padding-left:1.1em}
+li{margin:6px 0}
+li::marker{color:var(--sub)}
+.stack{color:var(--sub);font-size:14.5px;margin-top:16px;line-height:1.6}
+
+.proj{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);padding-block:clamp(28px,4vw,52px);border-top:1px solid var(--line);align-items:start}
+.proj:first-of-type{border-top:0;padding-top:0}
+.proj figure{margin:0}
+.proj video{width:100%;border-radius:6px;background:#000}
+.proj .tall{background:var(--well);border-radius:6px;padding:clamp(12px,2vw,24px);display:flex;justify-content:center}
+.proj .tall video{width:auto;max-height:620px;max-width:100%}
+.num{display:flex;align-items:baseline;gap:14px;margin:4px 0 18px;flex-wrap:wrap}
+.num b{font:700 clamp(44px,5vw,64px)/1 var(--sans);color:var(--acc);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.num span{color:var(--sub);font-size:14.5px;line-height:1.55;flex:1 1 12em}
+
+.job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,56px)}
+.job p{margin:0 0 12px}
+.cases{display:grid;gap:0}
+.case{padding:20px 0;border-top:1px solid var(--line)}
+.case:first-child{border-top:0;padding-top:0}
+.case h4{font-size:17px;margin:0 0 6px}
+.case p{margin:0}
+.pair{display:flex;gap:clamp(20px,4vw,48px);flex-wrap:wrap;margin-top:14px}
+.pair div b{display:block;font:700 clamp(32px,3.6vw,44px)/1 var(--sans);color:var(--acc)}
+.pair div span{color:var(--sub);font-size:14px}
+
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
+.rows{margin:0;padding:0;list-style:none}
+.rows li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line);margin:0}
+.rows li:first-child{border-top:0;padding-top:0}
+.rows time,.rows i{color:var(--sub);font-style:normal;font-size:14.5px;padding-top:2px}
+.rows strong{display:block}
+.rows small{color:var(--sub);font-size:14.5px;display:block}
+
+footer{background:var(--ink);color:var(--bg)}
+footer h2{border-color:var(--bg)}
+footer a{color:inherit}
+.contact{display:flex;gap:clamp(24px,6vw,80px);flex-wrap:wrap;font-size:clamp(18px,2vw,22px)}
+.contact span{display:block;font-size:14px;opacity:.65;margin-bottom:4px}
+footer .end{margin-top:56px;font-size:13.5px;opacity:.6}
+
+@media(max-width:860px){
+  .hero,.proj,.job,.two{grid-template-columns:minmax(0,1fr)}
+  .who{display:flex;gap:20px;align-items:flex-end}
+  .who img{margin-bottom:0}
+  .proj .tall video{max-height:480px}
+}
+@media(max-width:520px){
+  .rows li{grid-template-columns:minmax(0,1fr);gap:2px}
+  .who img{width:72px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="band" style="padding-bottom:0">
+  <div class="wrap">
+    <nav>
+      <b>林灿旭</b>
+      <div><a href="#projects">项目</a><a href="#work">实习</a><a href="#edu">教育与技能</a><a href="#contact">联系</a></div>
+    </nav>
+    <div class="hero">
+      <div>
+        <div class="who">
+          <img src="media/photo.jpg" alt="林灿旭的照片">
+          <div><h1>林灿旭</h1><small>Lin Canxu · 机器人操作学习</small></div>
+        </div>
+      </div>
+      <div class="intro">
+        <p class="lead">新加坡国立大学机械工程硕士在读，在 ME Control Lab 跟 Prof. Chew Chee Meng 做机器人操作学习。</p>
+        <p class="lead">我主要研究机械臂操作：遥操作采数据、微调 VLA、在 UR10 上做盲评；也在仿真里按真机控制栈训强化学习插入专家。之前在银河通用做过规划控制算法实习。</p>
+        <dl class="facts">
+          <dt>现在</dt><dd>NUS 机械工程硕士 · ME Control Lab</dd>
+          <dt>之前</dt><dd>银河通用 Galbot，规划控制算法实习</dd>
+          <dt>常用</dt><dd>openpi / LeRobot / MuJoCo · MJWarp / C++17</dd>
+          <dt>邮箱</dt><dd><a href="mailto:lin862885097@gmail.com">lin862885097@gmail.com</a></dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2>项目</h2>
+    <div id="list"></div>
+  </div>
+</section>
+
+<section class="band" id="work" style="background:var(--well)">
+  <div class="wrap">
+    <h2>实习</h2>
+    <div class="job">
+      <div>
+        <h3 style="margin-top:0">银河通用 Galbot</h3>
+        <p class="meta">机器人规划控制算法实习生 · 苏州<br>2026.04 – 2026.07</p>
+        <p style="margin-top:16px">负责轮式双臂移动操作机器人 G1 / S1 的业务任务 pipeline。用 C++ 有限状态机把感知、导航、双臂运动规划和末端执行串起来，覆盖料箱搬运、零件装配、零件装箱、商超取货四类场景，从需求一直做到客户现场交付。</p>
+        <p>另外设计了失败恢复、重试和故障码上报，靠日志复盘真机失败案例。</p>
+        <div class="stack">C++17 · Python · ROS · CMake 交叉编译（Jetson Orin）· Eigen · PCL · OpenCV · Protobuf · DDS</div>
+      </div>
+      <div class="cases">
+        <div class="case">
+          <h4>料箱拆垛搬运（S1）</h4>
+          <p>参与状态机主流程、抓取顺序规划、点云碰撞检测、双臂协同抓取和导航–操作协同。把拆垛策略改成“短边优先、长边破死锁”的一步前瞻，加了多段轨迹预规划，导航途中就并行调整手臂姿态。</p>
+          <div class="pair">
+            <div><b>90%+</b><span>任务成功率（与团队）</span></div>
+            <div><b>−10–20 s</b><span>单箱节拍</span></div>
+          </div>
+        </div>
+        <div class="case">
+          <h4>零件装配 / 商超取货（G1）</h4>
+          <p>视觉定位加导槽引导的套装 pipeline，装配精度 1–2 mm；订单驱动的多品类货架取货：导航 → 吸盘吸取 → 放上传送带，带吸附检测和失败重试。两项都在客户现场演示过。</p>
+        </div>
+        <div class="case">
+          <h4>传统规划 + VLA 混合流程</h4>
+          <p>和 VLA 团队联调“位姿估计抓取 + VLA 精细放置”：FSM 管导航、抓取和阶段切换，关键阶段切到 VLA 推理。在同一任务上比较了 VLA 策略和规则 pipeline 的成功率、节拍与失败模式。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="edu">
+  <div class="wrap two">
+    <div>
+      <h2>教育</h2>
+      <ul class="rows">
+        <li><time>2026.08 – 2027.06</time><div><strong>新加坡国立大学</strong><small>机械工程硕士（预计毕业）· ME Control Lab</small></div></li>
+        <li><time>2025.09 – 2026.06</time><div><strong>新加坡国立大学苏州研究院</strong><small>机械工程本科 · NUS “3+1+1” 项目</small></div></li>
+        <li><time>2022.09 – 2025.06</time><div><strong>南京理工大学</strong><small>武器系统与工程本科 · GPA 3.49/4，专业 2/40<br>线性代数 98 · 概率统计 96 · 高等数学 92</small></div></li>
+      </ul>
+    </div>
+    <div>
+      <h2>技能</h2>
+      <ul class="rows">
+        <li><i>具身智能</i><div>VLA（π0 / π0.5、OpenVLA、RT-2），模仿学习（ACT、Diffusion Policy），强化学习（PPO、SAC、残差 RL、课程学习、非对称 actor-critic）；openpi、LeRobot、遥操作采集与真机盲评</div></li>
+        <li><i>机器人与控制</i><div>运动学 / 动力学、双臂运动规划、导纳控制、PID，FSM 任务编排与真机部署调试</div></li>
+        <li><i>编程与工具</i><div>C++17、Python、PyTorch、JAX；MuJoCo / MJWarp、ManiSkill 3、Isaac Sim、ROS2；Eigen、PCL、OpenCV；STM32 / ESP32</div></li>
+        <li><i>语言</i><div>IELTS 6.5 · CET-6 472</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer class="band" id="contact">
+  <div class="wrap">
+    <h2>联系</h2>
+    <div class="contact">
+      <div><span>邮箱</span><a href="mailto:lin862885097@gmail.com">lin862885097@gmail.com</a></div>
+      <div><span>所在地</span>新加坡</div>
+    </div>
+    <p class="end">林灿旭 · 2026 年 12 月更新</p>
+  </div>
+</footer>
+
+<script>
+{
+const P = [
+  {
+    vid: 'vla-ur10', meta: 'NUS ME5001 课题 · 2026.07 – 2026.11',
+    title: '用 π0 做语言条件的任务导向抓取与插孔（UR10 真机）',
+    num: '89%', numNote: '双孔场景下，语言条件策略抓对端的比例；纯视觉策略只有 44%，约等于随机。',
+    pts: [
+      '真机闭环：GELLO 遥操作采集 → LeRobot 处理 → π0 LoRA 微调 → 策略服务 → UR10 125 Hz 执行，共 328 条示教、21.5 万帧。',
+      '抓哪一端要由目标孔反推；放两个孔时，指令是唯一的目标线索。专家策略真机盲评抓对端 72/72。',
+      '发现微调后的 VLA 对指令“逐字匹配”，换个说法就失效，据此改了评估协议。顺手解决了 Blackwell / JAX 多卡训练问题，每步从 13.6 s 降到 7.5 s。'
+    ],
+    stack: 'Python · JAX（openpi π0 / π0.5）· LeRobot · MuJoCo · UR RTDE',
+    cap: '真机，策略相机视角，时间压缩。'
+  },
+  {
+    vid: 'rl-insert', meta: 'ME5001 子模块，个人完成 · 2026.12 至今',
+    title: 'UR10 高精度轴孔装配：强化学习插入专家（仿真）',
+    num: '100/100', numNote: '1–2 mm 间隙盲孔封存测试集，L1 圆、L2 圆、L2 方三组都无违规，峰值力 ≤ 13.7 N。',
+    pts: [
+      '按 UR10 CB3 的真实能力重建控制栈：12.5 Hz 策略 + 125 Hz 导纳内环，用 URSim 拟合 servoJ。伺服滞后导致接触颤振，用硬导纳加领先量封顶解决。',
+      'MJWarp 1280 个并行环境重训，L1 验证集 512/512；抓取 → 插入完整流程 100/100。',
+      '训练中修过奖励漏洞、探索悬停、浅插停滞三个问题，并为非对称 actor-critic 设计了孔位偏置。'
+    ],
+    stack: 'Python · PyTorch · PPO · MuJoCo / MJWarp · ManiSkill 3 · 导纳控制',
+    cap: 'ManiSkill 3 仿真：规划抓取 → 搬运对准 → 交给 PPO 插入。'
+  },
+  {
+    vid: 'wheel-leg', tall: true, meta: 'NUS ME4500 课程项目，负责控制算法 · 2025.10 – 2025.12',
+    title: '桌面双轮足机器人：平衡、跳跃、语音与跟随',
+    pts: [
+      'ESP32 上的运动控制：轮子用 FOC 电压力矩模式，俯仰角、角速度、轮位移、轮速四项状态反馈做倒立摆平衡；腿部舵机按 roll 角差动调平，增益随身高调度，静止时小力矩积分补偿，重心在线自适应。',
+      '跳跃状态机：蓄能 → 伸腿起跳 → 空中收腿 → 靠轮速突变判断着地。滞空只保留姿态反馈，着地重置位移零点；另外处理冲击缓冲、倒地恢复、坐下 / 起立。',
+      '用一个“虚拟摇杆”接口接入三种指令源：Xbox 蓝牙手柄、小智 AI 语音板经 UART 发来的文本命令（与组员协作接入），以及超声测距加双红外的自主跟随。下游平衡控制器不用改。'
+    ],
+    stack: 'C++ · ESP32 · PlatformIO · SimpleFOC · MPU6050 · 总线舵机 · BLE',
+    cap: '视频有声音，可以打开听。'
+  },
+  {
+    vid: 'koch-act', meta: '本科毕业设计 · 导师 Prof. Chew Chee Meng · 2025.10 – 2026.05',
+    title: '低成本机械臂上的模仿学习',
+    pts: [
+      '参照 ALOHA 搭建并调试 Koch v1.1 主从臂，基于 Dynamixel 协议写舵机底层控制，用主从关节角映射做遥操作数据采集。',
+      '在 Hugging Face LeRobot 上复现并部署 ACT：输入图像和关节状态，输出动作序列，在真机上端到端完成抓取与放置。'
+    ],
+    stack: 'Python · LeRobot · ACT · Dynamixel',
+    cap: 'Koch v1.1，分拣彩色方块。'
+  }
+];
+
+const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+document.getElementById('list').innerHTML = P.map(p => `
+  <article class="proj">
+    <figure>
+      <div class="${p.tall ? 'tall' : ''}">
+        <video src="media/${p.vid}.mp4" poster="media/${p.vid}.jpg" controls muted loop playsinline preload="none" aria-label="${esc(p.title)}"></video>
+      </div>
+      <figcaption>${esc(p.cap)}</figcaption>
+    </figure>
+    <div>
+      <div class="meta">${esc(p.meta)}</div>
+      <h3>${esc(p.title)}</h3>
+      ${p.num ? `<div class="num"><b>${esc(p.num)}</b><span>${esc(p.numNote)}</span></div>` : ''}
+      <ul>${p.pts.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
+      <div class="stack">${esc(p.stack)}</div>
+    </div>
+  </article>`).join('');
+
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const touched = new WeakSet();
+const vids = [...document.querySelectorAll('.proj video')];
+vids.forEach(v => {
+  v.addEventListener('volumechange', () => touched.add(v));
+  v.addEventListener('seeking', () => touched.add(v));
+  v.addEventListener('pause', () => { if (!v.auto) touched.add(v); v.auto = false; });
+});
+if (!calm && 'IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => {
+    es.forEach(e => {
+      const v = e.target;
+      if (e.isIntersecting && e.intersectionRatio > 0.5) {
+        if (!touched.has(v) && v.paused) v.play().catch(() => {});
+      } else if (!v.paused) { v.auto = true; v.pause(); }
+    });
+  }, { threshold: [0, 0.5, 1] });
+  vids.forEach(v => io.observe(v));
+}
+}
+</script>
+</body>
+</html>
